@@ -1,0 +1,1 @@
+The TorrentClient Class is a wrapper that withholds all the behavior expected of a torrent client. Internally, it spawns a real torrent client as a daemon process and leaves a pipe open to the stdin of the subprocess, so as to send commands through the pipe.
